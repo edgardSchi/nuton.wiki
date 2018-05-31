@@ -1,7 +1,7 @@
 _ffmpeg_ wird benutzt, um nicht unterstütze Videocodecs zu konvertieren, damit diese benutzt werden können. Dies wird von _nuton_ so verwendet, sodass der Benutzer keinerlei Kenntnisse über das Programm haben muss.
 
 ## Einbinden von _ffmpeg_
-_ffmpeg_ kann [hier](https://www.ffmpeg.org/download.html) heruntergeladen werden. Unter dem Menüpunkt "Datei" > "Einstellungen", kann im Bereich "_ffmpeg_" der Pfad zum Programm festgelegt werden. Dazu wird der Button neben Textfeld mit dem Titel "Pfad" gedrückt. Es öffnet sich eine Fenster, sodass das Programm ausgewählt werden kann. Standardmäßig ist der Name des richtigen Programms "ffmpeg.exe".
+_ffmpeg_ kann [hier](https://www.ffmpeg.org/download.html) heruntergeladen werden. Unter dem Menüpunkt "Datei" > "Einstellungen", kann im Bereich "_ffmpeg_" der Pfad zum Programm festgelegt werden. Dazu wird der Button neben Textfeld mit dem Titel "Pfad" gedrückt. Es öffnet sich eine Fenster, sodass das Programm ausgewählt werden kann.
 
 ## Öffnen eines Videos mit _ffmpeg_
 Möchte man ein Video mit _ffmpeg_ öffnen, kann entweder "Shift + Strg + O" gedrückt werden oder im Menü wird der Punkt "Video mit ffmpeg importieren..." ausgewählt. Es öffnet sich ein Fenster, indem man das gewünschte Video auswählen kann.
