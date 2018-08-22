@@ -1,2 +1,2 @@
 * [Home](https://github.com/edgardSchi/nuton/wiki)
-* [Video öffnen](https://google.de)
+* [Video öffnen](https://github.com/edgardSchi/nuton/wiki/Video-%C3%B6ffnen)
