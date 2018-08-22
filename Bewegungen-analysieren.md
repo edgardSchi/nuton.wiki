@@ -5,7 +5,7 @@ Hier wird Schritt für Schritt erklärt, wie _Nuton_ genutzt werden kann um Bewe
 
 Ein Video kann unter dem Menüpunkt "Datei" > "Video öffnen..." oder durch klicken auf den "Video öffnen"-Button in der Toolbar geöffnet werden. Es öffnet sich ein Fenster, mit dem das gewünschte Video geöffnet werden kann.
 
-**Hinweis:** Falls Sie Probleme mit dem Finden oder Öffnen eines Videos haben, klicken Sie hier.
+**Hinweis:** Falls Sie Probleme mit dem Finden oder Öffnen eines Videos haben, klicken Sie [hier](https://github.com/edgardSchi/nuton/wiki/Video-%C3%B6ffnen).
 
 ### 2. Einstellungen anpassen
 
