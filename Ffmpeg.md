@@ -1,4 +1,4 @@
-_Ffmpeg_ wird benutzt, um nicht unterstütze Videocodecs zu konvertieren, damit diese benutzt werden können. Dies wird von _Nuton_ so verwendet, sodass der Benutzer keinerlei Kenntnisse über das Programm haben muss.
+_Ffmpeg_ wird verwendet, um nicht unterstütze Videocodecs zu konvertieren, damit diese benutzt werden können. Dies wird von _Nuton_ so verwendet, sodass der Benutzer keinerlei Kenntnisse über das Programm haben muss.
 
 ## Einbinden von _Ffmpeg_
 _Ffmpeg_ kann [hier](https://www.ffmpeg.org/download.html) heruntergeladen werden. Unter dem Menüpunkt "Datei" > "Einstellungen", kann im Bereich "_Ffmpeg_" der Pfad zum Programm festgelegt werden. Dazu wird der Button neben Textfeld mit dem Titel "Pfad" gedrückt. Es öffnet sich eine Fenster, sodass das Programm ausgewählt werden kann.
